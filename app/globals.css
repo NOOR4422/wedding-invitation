@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+
+:root {
+  --burgundy: #541212;
+  --gold: #866f31;
+}
+
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  background: var(--burgundy);
+  color: white;
+  min-height: 100vh;
+}
+
+
+body {
+  background: radial-gradient(
+    circle at center,
+    #6d1220,
+    #3b070f
+  );
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #541212;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #faf7ed;
+  border-radius: 20px;
+}
